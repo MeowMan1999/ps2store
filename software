@@ -1,0 +1,20 @@
+wle	Apps	wLaunchELF	553984	psu	card	APP_WLE-R3Z	BOOT/BOOT.ELF	File manager: copy, move and start anything on cards, USB and the network.	https://downloads.ps2homebrewstore.com/SAS/APP_WLE-R3Z.psu
+opl	Apps	Open PS2 Loader	1536000	psu	card	APP_OPL	APPS/OPNPS2LD.ELF,OPL/OPNPS2LD.ELF	Plays your games from USB, the network or a hard drive.	https://downloads.ps2homebrewstore.com/SAS/APP_OPL/APP_OPL120B2257.psu
+sms	Apps	Simple Media System	987136	psu	card	APP_SMS		Plays videos and music from USB or the network.	https://downloads.ps2homebrewstore.com/SAS/APP_SMS.psu
+argon	Apps	Argon	1027072	psu	card	APP_ARGON		Video player built on SMS, with a PS3-style menu.	https://downloads.ps2homebrewstore.com/SAS/APP_ARGON.psu
+esr	Apps	ESR Launcher	1141248	psu	card	APP_ESR-LAUNCHER		Starts backup DVDs patched with ESR.	https://downloads.ps2homebrewstore.com/SAS/APP_ESR-LAUNCHER.psu
+cheatdev	Apps	Cheat Device	320000	psu	card	APP_CHEATDEVICE-FORWARDER		Cheats for games on disc and homebrew.	https://downloads.ps2homebrewstore.com/SAS/APP_CHEATDEVICE-FORWARDER.psu
+apollo	Apps	Apollo Save Tool	1612800	psu	card	APP_APOLLO		Downloads, unlocks and fixes game saves.	https://downloads.ps2homebrewstore.com/SAS/APP_APOLLO.psu
+dkwdrv	Old consoles	DKWDRV	944128	psu	card	PS1_DKWDRV		Plays PS1 discs, with more options than the PS2's own player.	https://downloads.ps2homebrewstore.com/SAS/PS1_DKWDRV.psu
+picodrive	Old consoles	PicoDrive	1236992	psu	card	EMU_PICODRIVE		Sega Genesis / Mega Drive emulator.	https://downloads.ps2homebrewstore.com/SAS/EMU_PICODRIVE/EMU_PICODRIVE205.psu
+snesticle	Old consoles	SNESticle	5430588	elf	card	APP_SNESTICLE		Super Nintendo emulator.	https://github.com/hugorsgarcia/PS2SNESticle/releases/download/v0.3.5/SNESticle.elf
+fceumm	Old consoles	FCEUmm	1384060	elf	card	APP_FCEUMM		NES emulator.	https://github.com/ps2homebrew/Fceumm-PS2/releases/download/latest/fceu.elf
+retroarch	Old consoles	RetroArch	59050290	7z	usb	RETROARCH		Many old consoles in one program.	https://buildbot.libretro.com/stable/1.22.2/playstation/ps2/RetroArch_elf.7z
+retrolaunch	Old consoles	RETROLauncher	21072402	zip	usb	RETROLauncher		One menu for your ROMs and games, using RetroArch, OPL and others.	https://downloads.ps2homebrewstore.com/NON-SAS/RETROLauncher.zip
+hermes	Games	Hermes	2822656	psu	card	GME_HERMES		A free homebrew platformer by Retroguru.	https://downloads.ps2homebrewstore.com/SAS/GME_HERMES.psu
+doom	Games	PS2Doom	0	?	card	GME_DOOM		Doom, played with the free Freedoom game files.	
+padtest	Tools	Controller Test	819920	zip	card	DST_CONTROLLER		Checks every button and stick on your controllers.	https://downloads.ps2homebrewstore.com/NON-SAS/DST_CONTROLLER.zip
+ps2ident	Tools	PS2Ident	1278976	psu	card	DST_PS2IDENT		Shows your console's model, chips and BIOS.	https://downloads.ps2homebrewstore.com/SAS/DST_PS2IDENT.psu
+ps2temps	Tools	PS2 Temps	195584	psu	card	DST_PS2TEMPS		Shows your console's temperature (slim models).	https://downloads.ps2homebrewstore.com/SAS/DST_PS2TEMPS.psu
+romver	Tools	ROM Version Checker	1127424	psu	card	DST_ROMVERCHK		Tells you what your console's BIOS version supports.	https://downloads.ps2homebrewstore.com/SAS/DST_ROMVERCHK.psu
+cardtest	Tools	Original MemCard Test	246784	psu	card	DST_OG-CARD-TEST		Checks whether a memory card is a real Sony card.	https://downloads.ps2homebrewstore.com/SAS/DST_OG-CARD-TEST.psu
