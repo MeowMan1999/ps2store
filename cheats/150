@@ -1,77 +1,57 @@
-0 Infinite Health (On-Foot)
-0 Infinite Health (In-Car)
 0 Infinite Ammo
 0 Max Infinite Ammo
-0 Exra Ammo
-0 Never Reload
-0 Never Reload With Max Clip
-0 Less Vehicle Damage
-0 Vehicles Never Locked
-0 Visibility Never Increases
-0 Cop Heat Never Increases
-0 Always Gain Balls
-0 P1 Press {L1}+Up To Increase Balls
-0 P1 Press {L1}+Down To Decrease Balls
-0 Press {R1}+Up To Increase Cop Heat
-0 Press {R1}+Down To Decrease Cop Heat
-0 Press {R2}+Up To Increase Gang Heat
-0 Press {R2}+Down To Decrease Gang Heat
-0 Max Clean Cash
-0 No Clean Cash
-0 Max Dirty Cash
-0 No Dirty Cash
-0 Max Total Ammo Used
-0 No Total Ammo Used
-0 Max Total Kills
-0 No Total Kills
-0 Max Head Shots
-0 No Head Shots
-0 Max Left Nut Shots
-0 No Left Nut Shots
-0 Max Right Nut Shots
-0 No Right Nut Shots
-0 Max Groin Shots
-0 No Groin Shots
-0 Max Kidney Shots
-0 No Kidney Shots
-0 Max Arm Shots
-0 No Arm Shots
-0 Max Leg Shots
-0 No Leg Shots
-0 Max Chainsaw Arm Removals
-0 No Chainsaw Arm Removals
-0 Max Chainsaw Decapitations
-0 No Chainsaw Decapitations
-0 Max Chainsaw Leg Removals
-0 No Chainsaw Leg Removals
-0 Max Chainsaw Body Dismemberments
-0 No Chainsaw Body Dismemberments
-0 Max Melee Counters
-0 No Melee Counters
-0 Refill Health
-0 Fill Balls Meter
-0 Max Ammo
-0 Increase Gang Heat
-0 Decrease Gang Heat
-0 Increase Cop Heat
-0 Decrease Cop Heat
-0 Change Time Of Day
-0 Toggle Rain
-0 Toggle Lightning
-0 Repair Tony's Vehicle
-0 BReal-The World Is Yours-Music Track
-0 Spawn Bacinari
-0 Spawn Bulldozer
-0 Spawn Ariel MK III
-0 Spawn Odin VH88
-0 Spawn Bodog Stampede
-0 Black Suit Tony
-0 White Suit Tony
-0 White Suit Tony W/Shades
-0 Blue Pinstrike Suit Tony W/Shades
-0 Hawaiian Shirt Tony
-0 Hawaiian Shirt Tony W/Shades
-0 Gray Suit Tony
-0 Gray Suit Tony W/Shades
-0 Sandy Shirt Tony
-0 Sandy Shirt Tony W/Shades
+0 Extra Ammo
+0 Infinite Grenades/RPG
+0 Max Infinite Grenades/RPG
+0 Infinite Pesetas
+0 Max Pesetas
+0 Buying Items Doesnt Decrease Pesetas
+0 Buying Items Increases Pesetas
+0 All Items Sell For 30000
+0 All Items Sell For 25000
+0 All Items Sell For 20000
+0 All Items Sell For 15000
+0 All Items Sell For 10000
+0 All Items Sell For 5000
+0 Sell Item For Max Pesetas
+0 Equip Weapon For Max Ammo
+0 Equip Weapon For Red Rounds
+0 1-Hit Death (Enemies)
+0 Infinite Time For Button Masher Scenes
+0 Always Low Game Save Time
+0 No Times Saved Recorded
+0 Unlock Extras Menu
+0 Unlock Ada's Reports (Extras)
+0 Have All Ada's Reports
+0 Albert Wesker
+0 Jack Krauser
+0 Hunk
+0 Ada Wong
+0 All Characters
+0 Infinite Health
+0 Max Health
+0 Super Infinite Health
+0 Infinite Health (Alternate)
+0 Leon
+0 Ashley
+0 Ada
+0 Hunk
+0 Krauser
+0 Wesker
+0 Always Costume 1
+0 Always Costume 2
+0 Always Costume 3
+0 Always Costume 4 (Leon Only)
+0 Infinite Health
+0 Max Health
+0 Super Infinite Health
+0 Infinite Health (Alternate)
+0 Always Present
+0 Never Present
+0 Always Costume 1
+0 Always Costume 2
+0 Always Costume 3
+0 Always Costume 4 (Leon Only)
+0 Quick Score Gain
+0 Max Score
+0 Infinite Time
