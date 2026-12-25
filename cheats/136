@@ -1,106 +1,49 @@
-0 Home Team Scores 255
-0 Home Team Scores 150
-0 Home Team Scores 0
-0 Home Team Starts With 150
-0 Home Team Starts With 100
-0 Home Team Starts With 50
-0 Home Team Starts With 20
-0 Away Team Scores 255
-0 Away Team Scores 150
-0 Away Team Scores 0
-0 Away Team Starts With 150
-0 Away Team Starts With 100
-0 Away Team Starts With 50
-0 Away Team Starts With 20
-0 Everything Scores For Home Team
-0 Everything Scores For Away Team
-0 Always 1st Down
-0 Always 4th Down
-0 P1 Press {L1}+{SELECT} For 1st Down
-0 P1 Press {L1}+{SELECT} For 4th Down
-0 P2 Press {L1}+{SELECT} For 1st Down
-0 P2 Press {L1}+{SELECT} For 4th Down
-0 P3 Press {L1}+{SELECT} For 1st Down
-0 P3 Press {L1}+{SELECT} For 4th Down
-0 P4 Press {L1}+{SELECT} For 1st Down
-0 P4 Press {L1}+{SELECT} For 4th Down
-0 P5 Press {L1}+{SELECT} For 1st Down
-0 P5 Press {L1}+{SELECT} For 4th Down
-0 P6 Press {L1}+{SELECT} For 1st Down
-0 P6 Press {L1}+{SELECT} For 4th Down
-0 P7 Press {L1}+{SELECT} For 1st Down
-0 P7 Press {L1}+{SELECT} For 4th Down
-0 P8 Press {L1}+{SELECT} For 1st Down
-0 P8 Press {L1}+{SELECT} For 4th Down
-0 Home Team Always Has The Ball
-0 Away Team Always Has The Ball
-0 P1 Press {R1}+{SELECT} To Disable Timers
-0 P1 Press {R2}+{SELECT} To Enable Timers
-0 P2 Press {R1}+{SELECT} To Disable Timers
-0 P2 Press {R2}+{SELECT} To Enable Timers
-0 P3 Press {R1}+{SELECT} To Disable Timers
-0 P3 Press {R2}+{SELECT} To Enable Timers
-0 P4 Press {R1}+{SELECT} To Disable Timers
-0 P4 Press {R2}+{SELECT} To Enable Timers
-0 P5 Press {R1}+{SELECT} To Disable Timers
-0 P5 Press {R2}+{SELECT} To Enable Timers
-0 P6 Press {R1}+{SELECT} To Disable Timers
-0 P6 Press {R2}+{SELECT} To Enable Timers
-0 P7 Press {R1}+{SELECT} To Disable Timers
-0 P7 Press {R2}+{SELECT} To Enable Timers
-0 P8 Press {R1}+{SELECT} To Disable Timers
-0 P8 Press {R2}+{SELECT} To Enable Timers
-0 Infinite Pennant Credits
-0 Max Pennant Credits
-0 Buy 1 Pennant For Max Pennant Credits
-0 Buy Pennants With No Credits
-0 Have All Pennants
-0 Bigger Football
-0 Giant Football
-0 Super Football
-0 Ultra Football
-0 Field Goal's Score 10
-0 Field Goal's Score 5
-0 Field Goal's Score 1
-0 Touch Down's Score 10
-0 Touch Down's Score 5
-0 Touch Down's Score 1
-0 Extra Point's Score 10
-0 Extra Point's Score 5
-0 Extra Point's Score 2
-0 2-Point Conversions Score 10
-0 2-Point Conversions Score 5
-0 2-Point Conversions Score 1
-0 Safety's Score 10
-0 Safety's Score 5
-0 Safety's Score 1
-0 Field Goal's Score 10
-0 Field Goal's Score 5
-0 Field Goal's Score 1
-0 Touch Down's Score 10
-0 Touch Down's Score 5
-0 Touch Down's Score 1
-0 Extra Point's Score 10
-0 Extra Point's Score 5
-0 Extra Point's Score 2
-0 2-Point Conversions Score 10
-0 2-Point Conversions Score 5
-0 2-Point Conversions Score 1
-0 Safety's Score 10
-0 Safety's Score 5
-0 Safety's Score 1
-0 Field Goal's Score 10
-0 Field Goal's Score 5
-0 Field Goal's Score 1
-0 Touch Down's Score 10
-0 Touch Down's Score 5
-0 Touch Down's Score 1
-0 Extra Point's Score 10
-0 Extra Point's Score 5
-0 Extra Point's Score 2
-0 2-Point Conversions Score 10
-0 2-Point Conversions Score 5
-0 2-Point Conversions Score 1
-0 Safety's Score 10
-0 Safety's Score 5
-0 Safety's Score 1
+0 Infinite Cash
+0 Max Cash
+0 Buying Parts Doesnt Decrease Cash
+0 Buying Parts Increases Cash
+0 Infinite NOS Usage
+0 Max Infinite NOS
+0 Normal NOS Acceleration
+0 Super NOS Acceleration
+0 Ultra NOS Acceleration
+0 Infinite Speedbreaker
+0 Infinite Crew Charge Bar
+0 All Races Only Have 1 Racer
+0 Have All Challenges Completed
+0 Max Pursuits Evaded
+0 No Pursuits Evaded
+0 Max Times Busted
+0 No Times Busted
+0 Max Spike Strips Dodged (Single Pursuit)
+0 No Spike Strips Dodged (Single Pursuit)
+0 Max Spike Strips Dodged (Total)
+0 No Spike Strips Dodged (Total)
+0 Max Road Blocks Dodged (Single Pursuit)
+0 No Road Blocks Dodged (Single Pursuit)
+0 Max Road Blocks Dodged (Total)
+0 No Road Blocks Dodged (Total)
+0 Max Cops Rammed (Single Pursuit)
+0 No Cops Rammed (Single Pursuit)
+0 Max Cops Rammed (Total)
+0 No Cops Rammed (Total)
+0 Max Cops Disabled (Single Pursuit)
+0 No Cops Disabled (Single Pursuit)
+0 Max Cops Disabled (Total)
+0 No Cops Disabled (Total)
+0 Max Bounty (Single Pursuit)
+0 No Bounty (Single Pursuit)
+0 Max Bounty (Total)
+0 No Bounty (Total)
+0 Max Cost To State (Single Pursuit)
+0 No Cost To State (Single Pursuit)
+0 Max Cost To State (Total)
+0 No Cost To State (Total)
+0 Max Infractions (Single Pursuit)
+0 No Infractions (Single Pursuit)
+0 Max Infractions (Total)
+0 No Infractions (Total)
+0 Max Highest Heat Level
+0 No Highest Heat Level
+0 Max Highest Fine Paid
+0 No Highest Fine Paid
