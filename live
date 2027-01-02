@@ -1,0 +1,108 @@
+G	News and weather	News round the clock, and the weather
+C	CBS News 24/7	180	https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+C	Newsmax TV	180	https://amg00217-newsmax-amg00217c2-zeasn-us-2412.playouts.now.amagi.tv/playlist/amg00217-newsmaxmediafast-newsmaxn1-zeasnus/playlist.m3u8
+C	CGTN Documentary	180	https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+C	NBC News NOW	240	https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8	https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+C	LiveNOW from FOX	240	https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
+C	CNN Headlines	240	https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
+C	Al Jazeera	240	https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8	https://live-hls-web-aja-fa.thehlive.com/AJA/index.m3u8
+C	DW	240	https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+C	Euronews	240	https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8	https://streams.sofast.tv/euronewsen/live/eds/euronews-en/25017/euronews-en.m3u8
+C	Reuters	240	https://d5bxknkoxytmb.cloudfront.net/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8	https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
+C	Cheddar	216	https://wurlcheddar.global.transmit.live/hls/689ceac9301c34d3919676f3/v1/Cheddar/samsung_us/latest/main/hls/playlist.m3u8	https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
+C	Bloomberg Originals	216	https://d3qwwydnxv5vo9.cloudfront.net/v1/bloomberg_quicktake_3/samsungheadend_us/latest/main/hls/playlist.m3u8	https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
+C	Court TV	216	https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8	https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
+C	Fox Weather	216	https://amg01542-foxweatherllc-weather-vizious-exojt.amagi.tv/playlist/amg01542-foxweatherllc-weather-vizious/playlist.m3u8
+C	AccuWeather	240	https://accuweather-xumo.amagi.tv/playlist.m3u8	https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
+C	WeatherNation	216	https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8	https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
+G	90s and 2000s	Game shows, reality, comedy and drama from the 90s and early 2000s
+C	American Ninja Warrior	240	https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
+C	Best of Dr Phil	216	https://44afb29d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRHJQaGlsX0hMUw/playlist.m3u8
+C	Buzzr	240	https://buzzr-vizio.amagi.tv/playlist.m3u8
+C	Cinevault 80s	216	https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+C	Cold Case Files	240	https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8	https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
+C	Deal or No Deal	240	https://amg00627-amg00627c21-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00627-banijaygroup-dealornodeal-vizious/playlist.m3u8	https://deal-or-no-deal-rakuten.amagi.tv/playlist.m3u8
+C	Dog the Bounty Hunter	240	https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist.m3u8	https://amg00276-amg00276c11-samsung-gb-3484.playouts.now.amagi.tv/playlist.m3u8
+C	Fear Factor	240	https://amg00627-amg00627c24-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00627-banijaygroup-fearfactor-vizious/playlist.m3u8
+C	Ghost Hunters	240	https://amg00353-amg00353c18-vizio-us-2661.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunters-vizious/playlist.m3u8
+C	Hell's Kitchen	240	https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8	https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8
+C	Johnny Carson TV	240	https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
+C	Most Haunted	240	https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8
+C	Mr Bean Animated	240	https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8	https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+C	Mr Bean Live Action	240	https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+C	Nash Bridges	240	https://amg00353-amg00353c35-xumo-us-3804.playouts.now.amagi.tv/playlist.m3u8	https://amg00353-amg00353c35-vizio-us-8780.playouts.now.amagi.tv/playlist.m3u8
+C	SNL Vault	240	https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_channelId=99993017	https://xumo-xumoent-vc-103-d3uqt.fast.nbcuni.com/live/master.m3u8
+C	The Carol Burnett Show	240	https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
+C	The Price Is Right: The Barker Era	240	https://amg00145-letsplayinc-thepriceisright-xumo-eqq6a.amagi.tv/playlist.m3u8	https://amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv/playlist/amg00145-buzzr-bigballs-tpir-8min-rokuus/playlist.m3u8
+C	Weeds & Nurse Jackie	240	https://amg00353-amg00353c38-vizio-us-10595.playouts.now.amagi.tv/playlist.m3u8
+P	90's Kids	240	6452c814939a590008567a3b
+P	90s Kids TV 2	240	6452c77ed3fdde00080eb3a8
+P	Y2Kids TV	240	56171fafada51f8004c4b40f
+P	iCarly TV	240	6450209d939a5900084dba1d
+P	90s Throwback	240	5f4d86f519358a00072b978e
+G	Shows and movies	Old shows, films, anime and documentaries
+C	FilmRise Classic TV	144	https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
+C	FilmRise Western	144	https://dz05z8iljgvbe.cloudfront.net/master.m3u8
+C	FilmRise Anime	144	https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
+C	FilmRise Forensic Files	144	https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
+C	Unsolved Mysteries	144	https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
+C	Buzzfeed Unsolved	144	https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099
+C	Wu Tang Collection	144	https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
+C	Z Nation	144	https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883098
+C	Journy	144	https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
+C	Teletubbies	144	https://dy9gbyiaxw0rb.cloudfront.net/master.m3u8
+C	America's Test Kitchen	180	https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
+C	MST3K	240	https://mst3k-roku.amagi.tv/playlist.m3u8	https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8
+C	Doctor Who Classic	216	https://bbc-classicdrwho-1-us.xumo.wurl.tv/playlist.m3u8	https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
+C	Yu-Gi-Oh!	216	https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8	https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
+C	RetroCrush	216	https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8	https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8
+C	The Bob Ross Channel	216	https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8
+C	Mythbusters	240	https://amg00627-amg00627c14-rakuten-uk-4802.playouts.now.amagi.tv/index.m3u8	https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8
+C	Top Gear	240	https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
+C	Baywatch	240	https://baywatch-xumo.amagi.tv/playlist.m3u8	https://amg00145-buzzr-bigballs-baywatch-rokuus-qq7iy.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-rokuus/playlist.m3u8
+C	Retro TV	216	https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8	https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8
+C	NBC Comedy Vault	240	https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+C	Comedy Dynamics	216	https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8	https://linear-903.frequency.stream/mt/vizio/903/hls/master/playlist.m3u8
+C	Cinevault Westerns	216	https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
+C	MovieSphere	240	https://pb-wmei1j77c66s0.akamaized.net/MovieSphere.m3u8	https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+C	PBS Antiques Roadshow	240	https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
+C	Classic Arts Showcase	240	https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+C	Game Show Central	216	https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8
+C	Animax Asia	240	https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+C	Dark Matter TV	216	https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8	https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
+C	Hi-YAH!	216	https://linear-59.frequency.stream/dist/xumo/59/hls/master/playlist.m3u8	https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
+C	Midnight Pulp	216	https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8	https://d18l78mi5ujmqr.cloudfront.net/playlist.m3u8
+C	Moonbug Kids	240	https://moonbug-rokuus.amagi.tv/playlist.m3u8	https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
+C	Super Simple Songs	216	https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
+C	ducktv	216	https://mmm-dk.otteravision.com/DexaYJdJXkLqFxTK_DuckTVHDSAMS/DuckTVHDSAMS.stream/playlist.m3u8	https://stream.ads.ottera.tv/playlist.m3u8?network_id=13168
+P	Nickelodeon Pluto TV	240	5ca673e0d0bd6c2689c94ce3
+P	TOTALLY TURTLES	240	5d0c16d686454ead733d08f8
+P	Garfield and Friends	240	60faf9ddfcc1f200070a5932
+G	Sports	Wrestling, football, racing and sports talk
+C	TNA Wrestling	144	https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
+C	SportsGrid	180	https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8	https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
+C	FTF Sports	180	https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+C	Swerve Combat	144	https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+C	Real Madrid TV	180	https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+C	Red Bull TV	216	https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8	https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+C	MLB	216	https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
+C	NBA TV	240	https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
+C	NHL Network	240	https://nhl-firetv.amagi.tv/playlist.m3u8
+C	Stadium	216	https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+C	NBC Sports NOW	240	https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8	https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+C	Tennis Channel 2	240	https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
+C	FIFA+	216	https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8	https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+C	PursuitUP	216	https://linear-205.frequency.stream/dist/xumo/205/hls/master/playlist.m3u8
+C	Outdoor America	216	https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8
+G	Music	Concerts, jazz, film music and videos
+C	Qello Concerts	144	https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+C	DJAZZ	144	https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+C	Classica	144	https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+C	Movie Music	144	https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+C	ZenLIFE	144	https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+C	TikTok Radio	144	https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
+C	Vevo '80s	240	https://amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv/playlist/amg00056-vevotv-vevo80s-vizious/playlist.m3u8
+C	Vevo '90s	240	https://amg00056-vevotv-vevo90s-vizious-j79s1.amagi.tv/playlist/amg00056-vevotv-vevo90s-vizious/playlist.m3u8
+C	Vevo Country	240	https://amg00056-vevotv-vevocountry-vizious-nxv37.amagi.tv/playlist/amg00056-vevotv-vevocountry-vizious/playlist.m3u8
+C	Vevo Hip Hop	240	https://amg00056-vevotv-vevohiphop-vizious-ajd39.amagi.tv/playlist/amg00056-vevotv-vevohiphop-vizious/playlist.m3u8
+C	Vevo R&B	240	https://amg00056-vevotv-vevornb-vizious-emf6z.amagi.tv/playlist/amg00056-vevotv-vevornb-vizious/playlist.m3u8
